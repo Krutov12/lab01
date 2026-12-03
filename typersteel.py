@@ -10,11 +10,11 @@ def main(
     """
     Говорит "Привет" пользователю, опционально используя фамилию и формальный стиль.
     """
-    # greeting-style: default is informal
+# greeting-style: default is informal, formal via -f
     if formal:
         print(f"Добрый день, {name} {lastname}!")
     else:
-        print(f"Привет, {name}!")
+        print(f'Привет, {name}!')
 
 if __name__ == "__main__":
     typer.run(main)
