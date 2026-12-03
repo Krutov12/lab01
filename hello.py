@@ -1,5 +1,7 @@
 import typer
 
+# CLI собран на Typer: аргумент name обязателен, фамилия и --formal нет.
+
 def main(
     name: str,
     lastname: str = typer.Option("", help="Фамилия пользователя."),
