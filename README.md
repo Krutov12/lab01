@@ -4,7 +4,6 @@
 ![Git](https://img.shields.io/badge/Git-2.50.1-F05032?logo=git&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3.9-3776AB?logo=python&logoColor=white)
 ![GnuPG](https://img.shields.io/badge/GnuPG-signed-4B8BBE)
-![License](https://img.shields.io/badge/license-MIT-green)
 
 Лабораторная работа курса AppSec: подписанные коммиты, ветки `patch1` и `patch2`, merge и rebase с разрешением конфликта.
 
