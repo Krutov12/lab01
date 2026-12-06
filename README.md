@@ -27,3 +27,13 @@ source .venv/bin/activate
 python -m pip install typer
 python hello.py --help
 ```
+
+## Обвязка
+
+В корне: `LICENSE` (MIT, 2026, Крутов Алексей), `NOTICE`, `SECURITY.md`, `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md`.
+
+## Проверка
+
+```bash
+source .venv/bin/activate && python hello.py Krutov
+```
